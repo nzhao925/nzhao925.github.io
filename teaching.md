@@ -13,10 +13,12 @@ description: quantitative methods in empirical analysis, data science, and labor
 .teaching-table tr.tamu { background-color: transparent; }
 .teaching-table tr.swufe { background-color: var(--table-stripe); }
 .teaching-table code { padding: 0; }
-.teaching-table col.col-course { width: 30%; }
+.teaching-table col.col-course { width: 34%; }
 .teaching-table col.col-level { width: 20%; }
 .teaching-table col.col-inst { width: 24%; }
-.teaching-table col.col-year { width: 26%; }
+.teaching-table col.col-year { width: 22%; }
+.teaching-table td:nth-of-type(1),
+.teaching-table th:nth-of-type(1) { white-space: nowrap; }
 .teaching-table td:nth-of-type(2),
 .teaching-table td:nth-of-type(3),
 .teaching-table td:nth-of-type(4),
