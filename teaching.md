@@ -17,8 +17,6 @@ description: quantitative methods in empirical analysis, data science, and labor
 .teaching-table col.col-level { width: 20%; }
 .teaching-table col.col-inst { width: 22%; }
 .teaching-table col.col-year { width: 23%; }
-.teaching-table td:nth-of-type(1),
-.teaching-table th:nth-of-type(1) { white-space: nowrap; }
 .teaching-table td:nth-of-type(2),
 .teaching-table td:nth-of-type(3),
 .teaching-table td:nth-of-type(4),
@@ -32,9 +30,9 @@ description: quantitative methods in empirical analysis, data science, and labor
   .teaching-table col.col-inst { width: 28%; }
   .teaching-table col.col-year { width: 18%; }
 }
-.teaching-collage { max-width: 800px; margin: 28px auto 20px auto; text-align: center; }
+.teaching-collage { width: 100%; margin: 28px 0 20px 0; }
 .teaching-collage img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 10px rgba(0,0,0,0.12); display: block; }
-.teaching-collage .caption { margin-top: 10px; font-size: 0.9em; font-style: italic; color: #777; }
+.teaching-collage .caption { margin: 0 0 10px 0; font-size: 0.95em; font-style: italic; color: #777; text-align: center; }
 </style>
 
 ## Recent Teaching
@@ -47,11 +45,11 @@ description: quantitative methods in empirical analysis, data science, and labor
   <col class="col-year">
 </colgroup>
 <thead>
-<tr><th>Course</th><th>Level</th><th>Institution</th><th>Year (F = Fall, S = Spring)</th></tr>
+<tr><th>Course (student evaluation)</th><th>Level</th><th>Institution</th><th>Year (F = Fall, S = Spring)</th></tr>
 </thead>
 <tbody>
 <tr class="tamu">
-  <td>Marketing Research (course evaluation: 5.00/5.00; 4.63/5.00)</td>
+  <td>Marketing Research (5.00/5.00; 4.63/5.00)</td>
   <td>B.A. core</td>
   <td>TAMU (Marketing)</td>
   <td><code>2026F</code></td>
@@ -60,8 +58,8 @@ description: quantitative methods in empirical analysis, data science, and labor
 </table>
 
 <div class="teaching-collage">
+  <p class="caption">What students had to say</p>
   <img src="/mktg323_f26_feedback.jpg" alt="Student feedback for MKTG 323, Fall 2026">
-  <p class="caption">Student feedback — MKTG 323, Fall 2026</p>
 </div>
 
 <div style="margin-top: 40px;"></div>
