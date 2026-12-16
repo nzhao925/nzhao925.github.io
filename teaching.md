@@ -5,7 +5,26 @@ tagline:
 description: quantitative methods in empirical analysis, data science, and labor economics.
 ---
 
+<nav class="fs-sidenav" aria-label="Teaching sections">
+  <div class="fs-sidenav-title active"><a href="/teaching">Teaching</a></div>
+  <ul>
+    <li><a href="#recent-teaching">Recent Teaching</a></li>
+    <li><a href="#previous-teaching">Previous Teaching</a></li>
+  </ul>
+</nav>
+
+<div class="fs-mobile-nav" id="fs-mnav">
+  <button class="fs-mobile-toggle" type="button" aria-label="Open teaching menu" aria-expanded="false" onclick="var n=this.parentNode;var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false');">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="fs-mobile-menu">
+    <a href="#recent-teaching">Recent Teaching</a>
+    <a href="#previous-teaching">Previous Teaching</a>
+  </div>
+</div>
+
 <style>
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 .teaching-table { width: 100%; margin: 15px 0; border-collapse: collapse; table-layout: fixed; }
 .teaching-table th, .teaching-table td { border: none !important; padding: 8px 12px; text-align: left; vertical-align: top; }
 .teaching-table thead th { border-bottom: 1px solid #cccccc !important; font-weight: bold; }
