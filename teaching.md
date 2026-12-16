@@ -68,7 +68,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 <tbody>
 <tr class="tamu">
   <td>Marketing Research (5.00/5.00; 4.63/5.00)</td>
-  <td>B.A. core</td>
+  <td>BBA core</td>
   <td>TAMU (Marketing)</td>
   <td><code>2026F</code></td>
 </tr>
