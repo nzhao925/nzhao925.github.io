@@ -32,6 +32,9 @@ description: quantitative methods in empirical analysis, data science, and labor
   .teaching-table col.col-inst { width: 28%; }
   .teaching-table col.col-year { width: 18%; }
 }
+.teaching-collage { max-width: 800px; margin: 28px auto 20px auto; text-align: center; }
+.teaching-collage img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 10px rgba(0,0,0,0.12); display: block; }
+.teaching-collage .caption { margin-top: 10px; font-size: 0.9em; font-style: italic; color: #777; }
 </style>
 
 ## Recent Teaching
@@ -48,13 +51,18 @@ description: quantitative methods in empirical analysis, data science, and labor
 </thead>
 <tbody>
 <tr class="tamu">
-  <td>Marketing Research <!-- <code>| [<a href="https://scheduler.zoom.us/zhao-naibao/mktg323-office-hours" target="_blank">scheduler</a>] |</code> --></td>
+  <td>Marketing Research (course evaluation: 5.00/5.00; 4.63/5.00)</td>
   <td>B.A. core</td>
   <td>TAMU (Marketing)</td>
   <td><code>2026F</code></td>
 </tr>
 </tbody>
 </table>
+
+<div class="teaching-collage">
+  <img src="/mktg323_f26_feedback.jpg" alt="Student feedback for MKTG 323, Fall 2026">
+  <p class="caption">Student feedback — MKTG 323, Fall 2026</p>
+</div>
 
 <div style="margin-top: 40px;"></div>
 
