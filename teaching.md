@@ -78,7 +78,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 <div class="fs-carousel teaching-collage-wrap">
   <div class="fs-slide fs-slide-photo">
     <div class="fs-slide-image">
-      <div class="fs-slide-caption">What students had to say</div>
+      <div class="fs-slide-caption">What students had to say — MKTG 323, Fall 2026, Mays Business School</div>
       <img src="/mktg323_f26_feedback.jpg" alt="Student feedback for MKTG 323, Fall 2026">
     </div>
   </div>
