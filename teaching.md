@@ -30,9 +30,8 @@ description: quantitative methods in empirical analysis, data science, and labor
   .teaching-table col.col-inst { width: 28%; }
   .teaching-table col.col-year { width: 18%; }
 }
-.teaching-collage { width: 100%; margin: 28px 0 20px 0; }
-.teaching-collage img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 10px rgba(0,0,0,0.12); display: block; }
-.teaching-collage .caption { margin: 0 0 10px 0; font-size: 0.95em; font-style: italic; color: #777; text-align: center; }
+.teaching-collage-wrap { margin: 28px 0 20px; }
+.teaching-collage-wrap .fs-slide-caption { margin: 0 0 12px 0; }
 </style>
 
 ## Recent Teaching
@@ -57,9 +56,13 @@ description: quantitative methods in empirical analysis, data science, and labor
 </tbody>
 </table>
 
-<div class="teaching-collage">
-  <p class="caption">What students had to say</p>
-  <img src="/mktg323_f26_feedback.jpg" alt="Student feedback for MKTG 323, Fall 2026">
+<div class="fs-carousel teaching-collage-wrap">
+  <div class="fs-slide fs-slide-photo">
+    <div class="fs-slide-image">
+      <div class="fs-slide-caption">What students had to say</div>
+      <img src="/mktg323_f26_feedback.jpg" alt="Student feedback for MKTG 323, Fall 2026">
+    </div>
+  </div>
 </div>
 
 <div style="margin-top: 40px;"></div>
