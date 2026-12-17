@@ -55,7 +55,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 .abstract-body { background: var(--abstract-bg); border-left: 3px solid var(--accent); padding: 10px 14px; font-size: 13.5px; line-height: 1.6; text-align: justify; color: var(--text); }
 </style>
  
-## <a name="instructor"></a> Publications
+<h2 id="publications"><a name="instructor"></a>Publications</h2>
  
 <ul class="pub-list">
 <li>The Devil in the Air: Air Pollution and Dementia<br/>
@@ -93,7 +93,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 <!-- [In Chinese: "收入不平等、流动性约束与中国家庭储蓄率"，<strong>《经济研究》</strong>2018年第12期。该文被人大复印报刊资料《国民经济管理》2019 年第 4 期全文转载。] -->
  
 ---
-## <a name="workingpapers"></a> Selected Working Papers
+<h2 id="selected-working-papers"><a name="workingpapers"></a>Selected Working Papers</h2>
  
 <ul class="pub-list">
 <li>Targeting Customers and Measuring Campaign Effects under Model Uncertainty<br/>
