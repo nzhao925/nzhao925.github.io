@@ -53,7 +53,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 .abstract { max-height: 0; overflow: hidden; opacity: 0; transition: max-height .35s ease, opacity .25s ease, margin .35s ease; }
 .abstract.open { max-height: 1600px; opacity: 1; margin-top: .55em; }
 .abstract-body { background: var(--abstract-bg); border-left: 3px solid var(--accent); padding: 10px 14px; font-size: 13.5px; line-height: 1.6; text-align: justify; color: var(--text); }
-.paper-fig { float: right; width: 280px; margin: 4px -20px 10px 22px; }
+.paper-fig { float: right; width: 240px; margin: 4px -20px 10px 20px; }
 .paper-fig img { width: 100%; height: auto; display: block; background: var(--abstract-bg); border-radius: 6px; padding: 6px; cursor: zoom-in; box-sizing: border-box; }
 @media (max-width: 640px) { .paper-fig { width: 180px; margin: 2px 0 6px 12px; } .paper-fig img { padding: 4px; } }
 .zoom-overlay { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; background: rgba(20, 24, 28, 0.9); cursor: zoom-out; }
