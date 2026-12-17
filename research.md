@@ -43,7 +43,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 <style>
 .pub-list { list-style: none; padding-left: 0; }
 .pub-list > li { margin-bottom: 1em; line-height: 1.5; }
-.pub-list > li::after { content: ""; display: block; height: 0.5em; }
+.pub-list > li::after { content: ""; display: block; height: 0.5em; clear: both; }
 .pub-venue { font-size: 13.5px; }
 .pub-list code { color: var(--text-muted); }
 .abs-toggle { cursor: pointer; color: var(--accent); -webkit-user-select: none; user-select: none; }
@@ -55,8 +55,6 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 .abstract-body { background: var(--abstract-bg); border-left: 3px solid var(--accent); padding: 10px 14px; font-size: 13.5px; line-height: 1.6; text-align: justify; color: var(--text); }
 .paper-fig { float: right; width: 280px; margin: 4px -20px 10px 22px; }
 .paper-fig img { width: 100%; height: auto; display: block; background: var(--abstract-bg); border-radius: 6px; padding: 6px; cursor: zoom-in; box-sizing: border-box; }
-.pub-list > li::before { content: ""; display: table; }
-.pub-list > li { overflow: hidden; }
 @media (max-width: 640px) { .paper-fig { width: 180px; margin: 2px 0 6px 12px; } .paper-fig img { padding: 4px; } }
 .zoom-overlay { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; background: rgba(20, 24, 28, 0.9); cursor: zoom-out; }
 .zoom-overlay img { max-width: 94vw; max-height: calc(100vh - 110px); object-fit: contain; background: #fff; border-radius: 6px; box-shadow: 0 10px 40px rgba(0,0,0,0.4); }
