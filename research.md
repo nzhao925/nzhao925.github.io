@@ -53,6 +53,15 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 .abstract { max-height: 0; overflow: hidden; opacity: 0; transition: max-height .35s ease, opacity .25s ease, margin .35s ease; }
 .abstract.open { max-height: 1600px; opacity: 1; margin-top: .55em; }
 .abstract-body { background: var(--abstract-bg); border-left: 3px solid var(--accent); padding: 10px 14px; font-size: 13.5px; line-height: 1.6; text-align: justify; color: var(--text); }
+.paper-fig { float: right; width: 190px; margin: 4px 0 10px 22px; }
+.paper-fig img { width: 100%; height: 190px; object-fit: contain; background: var(--abstract-bg); border-radius: 6px; padding: 8px; cursor: zoom-in; box-sizing: border-box; display: block; }
+.pub-list > li::before { content: ""; display: table; }
+.pub-list > li { overflow: hidden; }
+@media (max-width: 640px) { .paper-fig { width: 120px; margin: 2px 0 6px 12px; } .paper-fig img { height: 120px; padding: 5px; } }
+.zoom-overlay { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; background: rgba(20, 24, 28, 0.9); cursor: zoom-out; }
+.zoom-overlay img { max-width: 94vw; max-height: calc(100vh - 110px); object-fit: contain; background: #fff; border-radius: 6px; box-shadow: 0 10px 40px rgba(0,0,0,0.4); }
+.zoom-overlay .zoom-cap { color: #fff; font-size: 14px; max-width: 94vw; text-align: center; }
+.zoom-overlay .zoom-x { position: absolute; top: 14px; right: 20px; font-size: 32px; line-height: 1; background: transparent; border: none; cursor: pointer; color: #fff; padding: 0; }
 </style>
  
 <h2 id="publications"><a name="instructor"></a>Publications</h2>
@@ -96,13 +105,13 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 <h2 id="selected-working-papers"><a name="workingpapers"></a>Selected Working Papers</h2>
  
 <ul class="pub-list">
-<li>Targeting Customers and Measuring Campaign Effects under Model Uncertainty<br/>
+<li><div class="paper-fig"><img class="zoomable" src="{{ BASE_PATH }}/research/web_targeting_waterfall.png" alt="Targeting Customers and Measuring Campaign Effects under Model Uncertainty" data-caption="Targeting Customers and Measuring Campaign Effects under Model Uncertainty"></div>Targeting Customers and Measuring Campaign Effects under Model Uncertainty<br/>
   <code>with Li Zheng</code><br/>
   <span class="pub-venue"><strong><em>Preparing for submission</em></strong>, 2026.</span><br/>
   <span class="pub-venue"><code><a class="abs-toggle" onclick="toggleAbs(this)"><span class="abs-arrow">&#9654;</span> abstract</a> | <a href="{{ BASE_PATH }}/research/targeting_manuscript.pdf" target="_blank">manuscript</a></code></span>
   <div class="abstract"><div class="abstract-body">This paper examines how firms should estimate and act on heterogeneous treatment effects, or conditional average treatment effects (CATEs), when competing causal machine learning methods disagree. We propose a model averaging framework that addresses model uncertainty through three choices: the criterion for evaluating CATE estimates, the weights for combining them, and, for targeting, the customer characteristics used for treatment assignment. Effect-focused model averaging (EF-MA) selects weights to improve the accuracy of reported treatment-effect summaries, and value-focused model averaging (VF-MA) jointly selects customer characteristics and weights to maximize policy value. We establish oracle guarantees without requiring any candidate to be correctly specified and evaluate our methods in two real-world applications. In an e-mail experiment, EF-MA reduces the error of a two-group effect summary by about 25% relative to selecting the most accurate CATE model. In a promotion experiment, VF-MA increases targeting profit by 11% relative to selecting the most accurate CATE model and by 8% relative to selecting the most profitable one. Our methods offer firms an alternative approach to navigating model uncertainty, with the potential to improve the measurement of campaign effects and the economic value of customer targeting.</div></div>
 </li>
-<li>Legal but Unwelcome: Recreational Cannabis Dispensaries and Consumer Patronage at Nearby Businesses<br/>
+<li><div class="paper-fig"><img class="zoomable" src="{{ BASE_PATH }}/research/web_event_study.png" alt="Legal but Unwelcome: Recreational Cannabis Dispensaries and Consumer Patronage at Nearby Businesses" data-caption="Legal but Unwelcome: Recreational Cannabis Dispensaries and Consumer Patronage at Nearby Businesses"></div>Legal but Unwelcome: Recreational Cannabis Dispensaries and Consumer Patronage at Nearby Businesses<br/>
   <code>with <a href="https://poole.ncsu.edu/people/fangfei-guo/" target="_blank">Fangfei Guo</a> and <a href="https://mays.tamu.edu/directory/yan-lucy-liu/" target="_blank">Yan (Lucy) Liu</a></code><br/>
   <span class="pub-venue"><strong><em>Reject and Resubmit, Marketing Science</em></strong>, 2026.</span><br/>
   <span class="pub-venue"><code><a class="abs-toggle" onclick="toggleAbs(this)"><span class="abs-arrow">&#9654;</span> abstract</a> | <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7742780" target="_blank">SSRN</a> | <a href="{{ BASE_PATH }}/research/rcd_manuscript.pdf" target="_blank">New draft coming soon</a></code></span>
@@ -137,6 +146,20 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
  
 <!-- ============ 摘要展开功能的脚本(只需保留一份) ============ -->
 <script>
+document.addEventListener('click', function(e){
+  var img = e.target.closest && e.target.closest('img.zoomable');
+  if(!img) return;
+  var o = document.createElement('div');
+  o.className = 'zoom-overlay';
+  o.setAttribute('role','dialog');
+  var cap = img.getAttribute('data-caption') || img.alt || '';
+  o.innerHTML = '<button class="zoom-x" aria-label="Close">&times;</button><img src="'+img.src+'" alt="'+(img.alt||'')+'"><div class="zoom-cap">'+cap+'</div>';
+  document.body.appendChild(o);
+  function close(){ o.remove(); document.removeEventListener('keydown', onKey); }
+  function onKey(ev){ if(ev.key==='Escape') close(); }
+  o.addEventListener('click', close);
+  document.addEventListener('keydown', onKey);
+});
 function toggleAbs(el){
   var item = el.closest('li');
   if(!item) return;
