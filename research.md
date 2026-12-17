@@ -53,7 +53,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 .abstract { max-height: 0; overflow: hidden; opacity: 0; transition: max-height .35s ease, opacity .25s ease, margin .35s ease; }
 .abstract.open { max-height: 1600px; opacity: 1; margin-top: .55em; }
 .abstract-body { background: var(--abstract-bg); border-left: 3px solid var(--accent); padding: 10px 14px; font-size: 13.5px; line-height: 1.6; text-align: justify; color: var(--text); }
-.paper-fig { float: right; width: 280px; margin: 4px 0 10px 22px; }
+.paper-fig { float: right; width: 280px; margin: 4px -20px 10px 22px; }
 .paper-fig img { width: 100%; height: auto; display: block; background: var(--abstract-bg); border-radius: 6px; padding: 6px; cursor: zoom-in; box-sizing: border-box; }
 .pub-list > li::before { content: ""; display: table; }
 .pub-list > li { overflow: hidden; }
