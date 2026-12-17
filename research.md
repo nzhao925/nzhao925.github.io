@@ -4,6 +4,29 @@ title: Research | Naibao Zhao
 tagline: 
 description: quantitative marketing, empirical IO, applied micro, household finance.
 ---
+
+<nav class="fs-sidenav" aria-label="Research sections">
+  <div class="fs-sidenav-title active"><a href="/research">Research</a></div>
+  <ul>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#selected-working-papers">Working Papers</a></li>
+  </ul>
+</nav>
+
+<div class="fs-mobile-nav" id="fs-mnav">
+  <button class="fs-mobile-toggle" type="button" aria-label="Open research menu" aria-expanded="false" onclick="var n=this.parentNode;var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false');">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="fs-mobile-menu">
+    <a href="#publications">Publications</a>
+    <a href="#selected-working-papers">Working Papers</a>
+  </div>
+</div>
+
+<style>
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+</style>
+
 <!--
 <div class="navbar">
     <div class="navbar-inner">
