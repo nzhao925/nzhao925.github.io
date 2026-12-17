@@ -12,17 +12,12 @@
          z-index: 100;
          background-color: var(--header-bg);
          transform: translateZ(0);
-         transition: padding .2s ease, box-shadow .2s ease;
+         transition: box-shadow .2s ease;
        }
-       .site-header hr {
-         margin-bottom: 0;
-         transition: margin-top .2s ease;
-       }
-       .site-header.condensed { padding-top: 2px; padding-bottom: 0; box-shadow: 0 1px 6px rgba(0,0,0,0.06); }
-       .site-header #author-name { transition: font-size .2s ease; }
-       .site-header.condensed #author-name { font-size: 1.3em; }
-       .site-header.condensed #ins-logo { max-height: 42px; transition: max-height .2s ease; }
-       #ins-logo { transition: max-height .2s ease; }
+       .site-header hr { margin-bottom: 0; }
+       .site-header .navbar { transition: padding .2s ease; }
+       .site-header.condensed .navbar { padding-top: 12px; padding-bottom: 12px; }
+       .site-header.condensed { box-shadow: 0 1px 6px rgba(0,0,0,0.06); }
        @media (max-width: 600px) {
          .container {
             flex-direction: column;
