@@ -163,12 +163,20 @@
       (function(){
         var h = document.querySelector('.site-header');
         if(!h) return;
-        function onScroll(){
-          if(window.scrollY > 40) h.classList.add('condensed');
-          else h.classList.remove('condensed');
+        var ON = 120, OFF = 40, ticking = false;
+        function update(){
+          ticking = false;
+          var y = window.scrollY;
+          if(!h.classList.contains('condensed')){
+            if(y > ON) h.classList.add('condensed');
+          } else {
+            if(y < OFF) h.classList.remove('condensed');
+          }
         }
-        window.addEventListener('scroll', onScroll, { passive: true });
-        onScroll();
+        window.addEventListener('scroll', function(){
+          if(!ticking){ requestAnimationFrame(update); ticking = true; }
+        }, { passive: true });
+        update();
       })();
     </script>
     {% if site.tracking_id %}
