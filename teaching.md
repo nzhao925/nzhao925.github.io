@@ -103,7 +103,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
   <td>Econometrics</td>
   <td>B.A. core</td>
   <td>SWUFE (RIEM)</td>
-  <td>2024S | 2022S | 2021S | 2020S</td>
+  <td>2024S, 2022S, 2021S, 2020S</td>
 </tr>
 <tr class="swufe">
   <td>Empirical Microeconomics</td>
@@ -115,19 +115,19 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
   <td>Quantitative Methods in Empirical Analysis</td>
   <td>Ph.D. &amp; M.A. core</td>
   <td>SWUFE (RIEM)</td>
-  <td>2021S | 2020S | 2019S</td>
+  <td>2021S, 2020S, 2019S</td>
 </tr>
 <tr class="swufe">
   <td>Principles of Microeconomics</td>
   <td>B.A. core</td>
   <td>SWUFE (SAI)</td>
-  <td>2021F | 2021S</td>
+  <td>2021F, 2021S</td>
 </tr>
 <tr class="swufe">
   <td>Principles of Macroeconomics</td>
   <td>B.A. core</td>
   <td>SWUFE (SAI)</td>
-  <td>2022S | 2020F</td>
+  <td>2022S, 2020F</td>
 </tr>
 <tr class="tamu">
   <td>Microeconomic Theory</td>
