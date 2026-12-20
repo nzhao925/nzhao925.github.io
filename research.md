@@ -93,15 +93,15 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
   <div class="ri-row">
     <span class="ri-label">Fields:</span>
     <div class="ri-tags">
-      <button class="ri-tag" data-tag="field-qm" data-count-override="5, including 3 upcoming">Quantitative Marketing</button>
+      <button class="ri-tag" data-tag="field-qm" data-count-override="5 (3 upcoming)">Quantitative Marketing</button>
       <button class="ri-tag" data-tag="field-econ">Economics</button>
     </div>
   </div>
   <div class="ri-row">
     <span class="ri-label">Methods:</span>
     <div class="ri-tags">
-      <button class="ri-tag" data-tag="method-structural">Structural Modeling and Estimation</button>
-      <button class="ri-tag" data-tag="method-rfwt">Reduced Form with Analytical Modeling</button>
+      <button class="ri-tag" data-tag="method-structural" data-count-override="6 (2 upcoming)">Structural Modeling and Estimation</button>
+      <button class="ri-tag" data-tag="method-rfwt" data-count-override="2 (1 upcoming)">Reduced Form with Analytical Modeling</button>
       <button class="ri-tag" data-tag="method-causal">Causal Inference</button>
       <button class="ri-tag" data-tag="method-experiment">Field Experiment</button>
       <button class="ri-tag" data-tag="method-ml">Machine Learning</button>
@@ -110,7 +110,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
   <div class="ri-row">
     <span class="ri-label">Topics:</span>
     <div class="ri-tags">
-      <span class="ri-tag ri-tag-upcoming">Social Media and Content Creator Marketing <span class="ri-count">(3, upcoming)</span></span>
+      <span class="ri-tag ri-tag-upcoming">Social Media and Content Creator Marketing <span class="ri-count">(3 upcoming)</span></span>
       <button class="ri-tag" data-tag="topic-contested">Contested Goods Marketing</button>
       <button class="ri-tag" data-tag="topic-methodsdev">Empirical Methods Development</button>
     </div>
@@ -218,7 +218,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
     var c = counts[t] || 0;
     var sp = document.createElement('span');
     sp.className = 'ri-count';
-    sp.textContent = '(' + (override || c) + ')';
+    sp.textContent = override ? override : '(' + c + ')';
     btn.appendChild(document.createTextNode(' '));
     btn.appendChild(sp);
   });
