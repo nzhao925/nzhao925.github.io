@@ -110,16 +110,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
   <div class="ri-row">
     <span class="ri-label">Topics:</span>
     <div class="ri-tags">
+      <span class="ri-tag ri-tag-upcoming">Social Media and Content Creator Marketing <span class="ri-count">(3, upcoming)</span></span>
       <button class="ri-tag" data-tag="topic-contested">Contested Goods Marketing</button>
       <button class="ri-tag" data-tag="topic-methodsdev">Empirical Methods Development</button>
-    </div>
-  </div>
-  <div class="ri-row ri-row-upcoming">
-    <span class="ri-label" aria-hidden="true"></span>
-    <div class="ri-tags">
-      <span class="ri-upcoming-inline">Upcoming:</span>
-      <span class="ri-tag ri-tag-upcoming">Social Media and Content Creator Marketing</span>
-      <span class="ri-tag ri-tag-upcoming">Digital Platforms and Society</span>
     </div>
   </div>
 </div>
