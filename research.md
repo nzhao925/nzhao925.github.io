@@ -66,47 +66,58 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 .zoom-overlay .zoom-cap { color: #fff; font-size: 14px; max-width: 94vw; text-align: center; }
 .zoom-overlay .zoom-x { position: absolute; top: 14px; right: 20px; font-size: 32px; line-height: 1; background: transparent; border: none; cursor: pointer; color: #fff; padding: 0; }
 
-.ri-box { background: var(--carousel-bg); border: 1px solid var(--carousel-border); border-radius: 8px; padding: 14px 18px 12px; margin: 10px 0 24px; font-size: 14px; }
-.ri-box h3 { margin: 0 0 10px; font-size: 16px; color: var(--text); font-weight: 600; }
-.ri-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 8px; margin-bottom: 6px; }
+.ri-box { background: var(--carousel-bg); border: 1px solid var(--carousel-border); border-radius: 8px; padding: 14px 18px 14px; margin: 10px 0 24px; font-size: 14px; position: relative; }
+.ri-box .ri-heading { margin: 0 0 12px; font-size: 1.5em; color: var(--heading); font-family: "Cormorant", Georgia, "Times New Roman", serif; font-weight: 600; }
+.ri-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
 .ri-row:last-of-type { margin-bottom: 0; }
-.ri-label { color: var(--text-muted); font-weight: 600; min-width: 60px; margin-right: 4px; }
+.ri-label { color: var(--text-muted); font-weight: 600; flex: 0 0 auto; min-width: 72px; }
+.ri-label.ri-label-upcoming { font-style: italic; font-weight: 500; min-width: 72px; }
+.ri-tags { display: flex; flex-wrap: wrap; gap: 6px 8px; flex: 1 1 auto; }
 .ri-tag { background: transparent; color: var(--text); border: 1px solid var(--table-border); border-radius: 999px; padding: 2px 10px; font: inherit; font-size: 13px; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .ri-tag:hover { border-color: var(--accent); color: var(--accent); }
 .ri-tag.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 .ri-tag .ri-count { opacity: 0.65; margin-left: 4px; font-size: 11.5px; }
 .ri-tag.active .ri-count { opacity: 0.9; }
-.ri-upcoming-label { color: var(--text-muted); font-style: italic; margin: 0 4px 0 8px; }
 .ri-tag-upcoming { background: transparent; color: var(--text-muted); border: 1px dashed var(--table-border); cursor: default; }
 .ri-tag-upcoming:hover { border-color: var(--table-border); color: var(--text-muted); }
-.ri-clear { margin-left: auto; color: var(--accent); font-size: 12.5px; cursor: pointer; text-decoration: none; display: none; }
+.ri-clear { position: absolute; top: 18px; right: 18px; color: var(--accent); font-size: 12.5px; cursor: pointer; text-decoration: none; display: none; }
 .ri-clear.visible { display: inline; }
 .ri-clear:hover { text-decoration: underline; }
 .pub-list > li.ri-hidden { display: none; }
 </style>
  
 <div class="ri-box" id="ri-box">
-  <h3>Research Interests</h3>
+  <div class="ri-heading">Research Interests</div>
+  <a class="ri-clear" id="ri-clear">show all</a>
   <div class="ri-row">
     <span class="ri-label">Fields:</span>
-    <button class="ri-tag" data-tag="field-qm">Quantitative Marketing</button>
-    <button class="ri-tag" data-tag="field-econ">Economics</button>
-    <a class="ri-clear" id="ri-clear">show all</a>
+    <div class="ri-tags">
+      <button class="ri-tag" data-tag="field-qm">Quantitative Marketing</button>
+      <button class="ri-tag" data-tag="field-econ">Economics</button>
+    </div>
   </div>
   <div class="ri-row">
     <span class="ri-label">Methods:</span>
-    <button class="ri-tag" data-tag="method-structural">Structural Modeling and Estimation</button>
-    <button class="ri-tag" data-tag="method-rfwt">Reduced Form with Theory</button>
-    <button class="ri-tag" data-tag="method-causal">Causal Inference</button>
-    <button class="ri-tag" data-tag="method-experiment">Field Experiment</button>
+    <div class="ri-tags">
+      <button class="ri-tag" data-tag="method-structural">Structural Modeling and Estimation</button>
+      <button class="ri-tag" data-tag="method-rfwt">Reduced Form with Theory</button>
+      <button class="ri-tag" data-tag="method-causal">Causal Inference</button>
+      <button class="ri-tag" data-tag="method-experiment">Field Experiment</button>
+    </div>
   </div>
   <div class="ri-row">
     <span class="ri-label">Topics:</span>
-    <button class="ri-tag" data-tag="topic-contested">Contested Goods Marketing</button>
-    <button class="ri-tag" data-tag="topic-methodsdev">Empirical Methods Development</button>
-    <span class="ri-upcoming-label">Upcoming:</span>
-    <span class="ri-tag ri-tag-upcoming">Social Media and Content Creator Marketing</span>
-    <span class="ri-tag ri-tag-upcoming">Digital Platforms and Society</span>
+    <div class="ri-tags">
+      <button class="ri-tag" data-tag="topic-contested">Contested Goods Marketing</button>
+      <button class="ri-tag" data-tag="topic-methodsdev">Empirical Methods Development</button>
+    </div>
+  </div>
+  <div class="ri-row">
+    <span class="ri-label ri-label-upcoming">Upcoming:</span>
+    <div class="ri-tags">
+      <span class="ri-tag ri-tag-upcoming">Social Media and Content Creator Marketing</span>
+      <span class="ri-tag ri-tag-upcoming">Digital Platforms and Society</span>
+    </div>
   </div>
 </div>
 
