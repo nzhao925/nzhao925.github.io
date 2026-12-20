@@ -71,7 +71,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 .ri-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
 .ri-row:last-of-type { margin-bottom: 0; }
 .ri-label { color: var(--text-muted); font-weight: 600; flex: 0 0 auto; min-width: 72px; }
-.ri-label.ri-label-upcoming { font-style: italic; font-weight: 500; min-width: 72px; }
+.ri-row-upcoming { margin-top: -2px; }
+.ri-upcoming-inline { color: var(--text-muted); font-style: italic; align-self: center; margin-right: 2px; }
 .ri-tags { display: flex; flex-wrap: wrap; gap: 6px 8px; flex: 1 1 auto; }
 .ri-tag { background: transparent; color: var(--text); border: 1px solid var(--table-border); border-radius: 999px; padding: 2px 10px; font: inherit; font-size: 13px; cursor: pointer; transition: background .15s, color .15s, border-color .15s; }
 .ri-tag:hover { border-color: var(--accent); color: var(--accent); }
@@ -112,9 +113,10 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
       <button class="ri-tag" data-tag="topic-methodsdev">Empirical Methods Development</button>
     </div>
   </div>
-  <div class="ri-row">
-    <span class="ri-label ri-label-upcoming">Upcoming:</span>
+  <div class="ri-row ri-row-upcoming">
+    <span class="ri-label" aria-hidden="true"></span>
     <div class="ri-tags">
+      <span class="ri-upcoming-inline">Upcoming:</span>
       <span class="ri-tag ri-tag-upcoming">Social Media and Content Creator Marketing</span>
       <span class="ri-tag ri-tag-upcoming">Digital Platforms and Society</span>
     </div>
