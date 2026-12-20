@@ -104,6 +104,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
       <button class="ri-tag" data-tag="method-rfwt">Reduced Form with Theory</button>
       <button class="ri-tag" data-tag="method-causal">Causal Inference</button>
       <button class="ri-tag" data-tag="method-experiment">Field Experiment</button>
+      <button class="ri-tag" data-tag="method-ml">Machine Learning</button>
     </div>
   </div>
   <div class="ri-row">
@@ -164,7 +165,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 <h2 id="selected-working-papers"><a name="workingpapers"></a>Selected Working Papers</h2>
  
 <ul class="pub-list">
-<li data-tags="field-qm topic-methodsdev"><div class="paper-fig"><img class="zoomable" src="{{ BASE_PATH }}/research/web_targeting_waterfall.png" alt="Targeting Customers and Measuring Campaign Effects under Model Uncertainty" data-caption="Targeting Customers and Measuring Campaign Effects under Model Uncertainty"></div>Targeting Customers and Measuring Campaign Effects under Model Uncertainty<br/>
+<li data-tags="field-qm method-ml topic-methodsdev"><div class="paper-fig"><img class="zoomable" src="{{ BASE_PATH }}/research/web_targeting_waterfall.png" alt="Targeting Customers and Measuring Campaign Effects under Model Uncertainty" data-caption="Targeting Customers and Measuring Campaign Effects under Model Uncertainty"></div>Targeting Customers and Measuring Campaign Effects under Model Uncertainty<br/>
   <code>with Li Zheng</code><br/>
   <span class="pub-venue"><strong><em>Preparing for submission</em></strong>, 2026.</span><br/>
   <span class="pub-venue"><code><a class="abs-toggle" onclick="toggleAbs(this)"><span class="abs-arrow">&#9654;</span> abstract</a> | <a href="{{ BASE_PATH }}/research/targeting_manuscript.pdf" target="_blank">manuscript</a></code></span>
