@@ -66,8 +66,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
 .zoom-overlay .zoom-cap { color: #fff; font-size: 14px; max-width: 94vw; text-align: center; }
 .zoom-overlay .zoom-x { position: absolute; top: 14px; right: 20px; font-size: 32px; line-height: 1; background: transparent; border: none; cursor: pointer; color: #fff; padding: 0; }
 
-.ri-box { margin: 10px -40px 24px -40px; font-size: 14px; position: relative; }
-@media (max-width: 640px) { .ri-box { margin-left: 0; margin-right: 0; } }
+.ri-box { margin: 10px 0 24px; font-size: 14px; position: relative; }
 .ri-box .ri-heading { margin: 0 0 10px; font-size: 1.5rem; color: var(--heading); font-family: "Cormorant", Georgia, "Times New Roman", serif; font-weight: 600; }
 .ri-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 8px; }
 .ri-row:last-of-type { margin-bottom: 0; }
