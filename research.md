@@ -93,7 +93,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
   <div class="ri-row">
     <span class="ri-label">Fields:</span>
     <div class="ri-tags">
-      <button class="ri-tag" data-tag="field-qm">Quantitative Marketing</button>
+      <button class="ri-tag" data-tag="field-qm" data-count-override="5, including 3 upcoming">Quantitative Marketing</button>
       <button class="ri-tag" data-tag="field-econ">Economics</button>
     </div>
   </div>
@@ -214,10 +214,11 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
   });
   tags.forEach(function(btn){
     var t = btn.getAttribute('data-tag');
+    var override = btn.getAttribute('data-count-override');
     var c = counts[t] || 0;
     var sp = document.createElement('span');
     sp.className = 'ri-count';
-    sp.textContent = '(' + c + ')';
+    sp.textContent = '(' + (override || c) + ')';
     btn.appendChild(document.createTextNode(' '));
     btn.appendChild(sp);
   });
