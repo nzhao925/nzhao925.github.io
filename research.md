@@ -101,7 +101,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 20px; }
     <span class="ri-label">Methods:</span>
     <div class="ri-tags">
       <button class="ri-tag" data-tag="method-structural">Structural Modeling and Estimation</button>
-      <button class="ri-tag" data-tag="method-rfwt">Reduced Form with Analytical Model</button>
+      <button class="ri-tag" data-tag="method-rfwt">Reduced Form with Analytical Modeling</button>
       <button class="ri-tag" data-tag="method-causal">Causal Inference</button>
       <button class="ri-tag" data-tag="method-experiment">Field Experiment</button>
       <button class="ri-tag" data-tag="method-ml">Machine Learning</button>
